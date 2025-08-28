@@ -1,0 +1,25 @@
+# Build artifacts
+/build/
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.a
+*.lib
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE/editor configs
+.vscode/
+*.swp
+
+# OS-specific
+.DS_Store
+Thumbs.db
